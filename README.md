@@ -14,14 +14,14 @@ x install python-openstackclient
 
 ## Code insight
 
-Total: **180,152** lines of code across **1471** files in the top 5 languages.
+Total: **180,953** lines of code across **1474** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 168,426 | 11,568 | 27,610 | 616 |
+| Python | 169,209 | 11,616 | 27,717 | 618 |
 | ReStructuredText | 5,536 | 0 | 2,291 | 90 |
-| Yaml | 5,061 | 0 | 92 | 763 |
-| Toml | 981 | 3 | 32 | 1 |
+| Yaml | 5,073 | 0 | 93 | 764 |
+| Toml | 987 | 3 | 32 | 1 |
 | Ini | 122 | 3 | 13 | 1 |
 
 ## OpenSSF Scorecard
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6780
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6784
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 18 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 34 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 43 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 120 |
-| 360d | 2025-12-05 | 0 | 0 | 0 | 0 | 0 | 236 |
-| last720d | 2024-12-10 | 0 | 0 | 0 | 0 | 0 | 743 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 19 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 36 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 45 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 122 |
+| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 238 |
+| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 743 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:19:51Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:59Z._
