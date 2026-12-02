@@ -14,11 +14,11 @@ x install python-openstackclient
 
 ## Code insight
 
-Total: **180,953** lines of code across **1474** files in the top 5 languages.
+Total: **181,100** lines of code across **1475** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 169,209 | 11,616 | 27,717 | 618 |
+| Python | 169,356 | 11,619 | 27,733 | 619 |
 | ReStructuredText | 5,536 | 0 | 2,291 | 90 |
 | Yaml | 5,073 | 0 | 93 | 764 |
 | Toml | 987 | 3 | 32 | 1 |
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6784
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6788
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 19 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 36 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 45 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 122 |
-| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 238 |
-| last720d | 2024-12-11 | 0 | 0 | 0 | 0 | 0 | 743 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 21 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 38 |
+| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 47 |
+| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 360d | 2025-12-07 | 0 | 0 | 0 | 0 | 0 | 240 |
+| last720d | 2024-12-12 | 0 | 0 | 0 | 0 | 0 | 746 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:25:59Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:39:30Z._
