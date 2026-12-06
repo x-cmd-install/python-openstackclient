@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 362 · **Forks**: 215 · **Open issues**: 0 · **Contributors**: 406
+- **Stars**: 362 · **Forks**: 215 · **Open issues**: 0 · **Contributors**: 405
 
 ## Totals (cumulative)
 
@@ -52,12 +52,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 21 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 38 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 0 | 0 | 47 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 0 | 0 | 124 |
-| 360d | 2025-12-10 | 0 | 0 | 0 | 0 | 0 | 240 |
-| last720d | 2024-12-15 | 0 | 0 | 0 | 0 | 0 | 738 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 21 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 38 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 47 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 0 | 0 | 124 |
+| 360d | 2025-12-11 | 0 | 0 | 0 | 0 | 0 | 240 |
+| last720d | 2024-12-16 | 0 | 0 | 0 | 0 | 0 | 738 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:04:25Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:59:00Z._
