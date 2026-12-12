@@ -14,13 +14,13 @@ x install python-openstackclient
 
 ## Code insight
 
-Total: **181,128** lines of code across **1477** files in the top 5 languages.
+Total: **180,998** lines of code across **1478** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 169,384 | 11,641 | 27,743 | 621 |
+| Python | 169,224 | 11,591 | 27,635 | 621 |
 | ReStructuredText | 5,536 | 0 | 2,291 | 90 |
-| Yaml | 5,073 | 0 | 93 | 764 |
+| Yaml | 5,103 | 0 | 94 | 765 |
 | Toml | 987 | 3 | 32 | 1 |
 | Ini | 122 | 3 | 13 | 1 |
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6789
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 16 |
-| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 34 |
-| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 46 |
-| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 104 |
-| 360d | 2025-12-16 | 0 | 0 | 0 | 0 | 0 | 232 |
-| last720d | 2024-12-21 | 0 | 0 | 0 | 0 | 0 | 729 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 21 |
+| last60d | 2026-10-13 | 0 | 0 | 0 | 0 | 0 | 39 |
+| 90d | 2026-09-13 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last180d | 2026-06-15 | 0 | 0 | 0 | 0 | 0 | 109 |
+| 360d | 2025-12-17 | 0 | 0 | 0 | 0 | 0 | 237 |
+| last720d | 2024-12-22 | 0 | 0 | 0 | 0 | 0 | 734 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:36:28Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:16:07Z._
