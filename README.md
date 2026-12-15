@@ -14,13 +14,13 @@ x install python-openstackclient
 
 ## Code insight
 
-Total: **180,998** lines of code across **1478** files in the top 5 languages.
+Total: **180,835** lines of code across **1478** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 169,224 | 11,591 | 27,635 | 621 |
+| Python | 169,038 | 11,479 | 27,568 | 618 |
 | ReStructuredText | 5,536 | 0 | 2,291 | 90 |
-| Yaml | 5,103 | 0 | 94 | 765 |
+| Yaml | 5,126 | 0 | 94 | 768 |
 | Toml | 987 | 3 | 32 | 1 |
 | Ini | 122 | 3 | 13 | 1 |
 
@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6794
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6798
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 9 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 0 | 37 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 0 | 48 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 0 | 0 | 93 |
-| 360d | 2025-12-19 | 0 | 0 | 0 | 0 | 0 | 236 |
-| last720d | 2024-12-24 | 0 | 0 | 0 | 0 | 0 | 734 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 0 | 0 | 10 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 0 | 0 | 51 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 0 | 0 | 96 |
+| 360d | 2025-12-20 | 0 | 0 | 0 | 0 | 0 | 239 |
+| last720d | 2024-12-25 | 0 | 0 | 0 | 0 | 0 | 738 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:36:59Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:49:47Z._
