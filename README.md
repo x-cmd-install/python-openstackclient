@@ -14,14 +14,14 @@ x install python-openstackclient
 
 ## Code insight
 
-Total: **180,962** lines of code across **1479** files in the top 5 languages.
+Total: **187,752** lines of code across **1502** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 169,155 | 11,480 | 27,575 | 618 |
-| ReStructuredText | 5,536 | 0 | 2,291 | 90 |
-| Yaml | 5,136 | 0 | 95 | 769 |
-| Toml | 987 | 3 | 32 | 1 |
+| Python | 175,825 | 11,715 | 28,674 | 637 |
+| ReStructuredText | 5,592 | 0 | 2,323 | 90 |
+| Yaml | 5,169 | 0 | 96 | 773 |
+| Toml | 1,018 | 3 | 32 | 1 |
 | Ini | 122 | 3 | 13 | 1 |
 
 ## OpenSSF Scorecard
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 362 · **Forks**: 215 · **Open issues**: 0 · **Contributors**: 405
+- **Stars**: 362 · **Forks**: 215 · **Open issues**: 0 · **Contributors**: 408
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6800
+- **Releases**: 0 · **Merged PRs**: 0 · **Open PRs**: 0 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 6830
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 0 | 0 | 0 | 4 |
-| last60d | 2026-10-23 | 0 | 0 | 0 | 0 | 0 | 37 |
-| 90d | 2026-09-23 | 0 | 0 | 0 | 0 | 0 | 50 |
-| last180d | 2026-06-25 | 0 | 0 | 0 | 0 | 0 | 82 |
-| 360d | 2025-12-27 | 0 | 0 | 0 | 0 | 0 | 240 |
-| last720d | 2025-01-01 | 0 | 0 | 0 | 0 | 0 | 740 |
+| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 49 |
+| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 0 | 62 |
+| last180d | 2026-06-26 | 0 | 0 | 0 | 0 | 0 | 98 |
+| 360d | 2025-12-28 | 0 | 0 | 0 | 0 | 0 | 258 |
+| last720d | 2025-01-02 | 0 | 0 | 0 | 0 | 0 | 770 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for python-openstackclient lives in the [x-cmd/install](https:/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:53:22Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:17:21Z._
